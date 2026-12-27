@@ -1,0 +1,6 @@
+{
+  "name": "ManiPesa",
+  "description": "Post tasks, earn easily, manage your BDT wallet, and invite friends for lifetime referral rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
